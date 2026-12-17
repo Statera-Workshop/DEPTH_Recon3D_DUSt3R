@@ -1,0 +1,33 @@
+{
+  "model": "depth_dust3r",
+  "group": "DEPTH",
+  "stage": "S-infer",
+  "metric": "delta1_medscaled_KITTI5k",
+  "value": 0.8127205974810298,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.3848
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 18:12:38",
+  "extra": {
+    "item": "DUSt3R",
+    "hf": "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+    "split": "all image_2",
+    "images": 200,
+    "invalid_images": 0,
+    "inverted_images": 0,
+    "sec_per_image": 0.112,
+    "absrel": 0.1403,
+    "d1": 0.8127,
+    "const_d1": 0.2848,
+    "peak_vram_gb": 2.36,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.074,
+  "end": "2026-12-17 18:17:04"
+}
